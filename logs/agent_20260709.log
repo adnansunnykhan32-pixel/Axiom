@@ -1,0 +1,30 @@
+2026-07-09 13:53:43 | INFO     | AgenticAI | Logging system initialized
+2026-07-09 13:53:43 | INFO     | AgenticAI | LLMService initialized with model: gemini-2.5-flash
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: calculator
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: file_reader
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: pdf_reader
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: image_analyzer
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: internet_search
+2026-07-09 13:53:45 | INFO     | AgenticAI | Tool registered: browser
+2026-07-09 13:53:55 | INFO     | AgenticAI | Sending prompt with 1 previous messages
+2026-07-09 13:53:57 | INFO     | AgenticAI | Tool call detected: calculator({'expression': '15 * 23'})
+2026-07-09 13:53:57 | INFO     | AgenticAI | TOOL_CALL | calculator | Params: {'expression': '15 * 23'} | Result: Result: 345...
+2026-07-09 13:58:11 | INFO     | AgenticAI | Logging system initialized
+2026-07-09 13:58:11 | INFO     | AgenticAI | LLMService initialized with model: gemini-2.5-flash
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: calculator
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: file_reader
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: pdf_reader
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: image_analyzer
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: internet_search
+2026-07-09 13:58:13 | INFO     | AgenticAI | Tool registered: browser
+2026-07-09 13:58:17 | INFO     | AgenticAI | Sending prompt with 1 previous messages
+2026-07-09 13:58:18 | INFO     | AgenticAI | Tool call detected: calculator({'expression': '15 * 23'})
+2026-07-09 13:58:18 | INFO     | AgenticAI | TOOL_CALL | calculator | Params: {'expression': '15 * 23'} | Result: Result: 345...
+2026-07-09 14:05:04 | INFO     | AgenticAI | Logging system initialized
+2026-07-09 14:05:04 | INFO     | AgenticAI | LLMService initialized with model: gemini-2.5-flash
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: calculator
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: file_reader
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: pdf_reader
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: image_analyzer
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: internet_search
+2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: browser

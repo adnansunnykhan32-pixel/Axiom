@@ -1,0 +1,39 @@
+# Git
+.git/
+.gitignore
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs (will be created in container)
+logs/
+
+# Database (will be created in container)
+data/*.db
+data/chromadb/
+
+# Environment variables (security)
+.env
+
+# Documentation
+*.md
+
+# Docker
+Dockerfile
+.dockerignore
