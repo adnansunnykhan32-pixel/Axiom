@@ -11,7 +11,7 @@ from typing import Optional
 
 
 class AgentLogger:
-    """Custom logger for the AgenticAI system."""
+    """Custom logger for the Axiom system."""
     
     _instance = None
     
@@ -27,7 +27,7 @@ class AgentLogger:
         os.makedirs("logs", exist_ok=True)
         
         # Create logger
-        self.logger = logging.getLogger("AgenticAI")
+        self.logger = logging.getLogger("Axiom")
         self.logger.setLevel(logging.DEBUG)
         
         # Prevent duplicate handlers

@@ -34,13 +34,8 @@ from app.tools.browser_tool import browser_tool
 def main():
     """Interactive chat loop with config system."""
     print("=" * 60)
-    print(f"🤖 {settings.app_name} v{settings.app_version}")
-    print(f"   Model: {settings.llm_model}")
-    print(f"   Memory: {settings.memory_type}")
-    print(f"   Log Level: {settings.log_level}")
-    print("=" * 60)
-    print("Modes: plan | agent | graph | mcp")
-    print("Commands: exit | quit | history | reload")
+    print("🤖 Axiom Nova v1")
+    print("   Your intelligent multi-agent assistant")
     print("=" * 60)
 
     # Register only enabled tools from config

@@ -28,3 +28,11 @@
 2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: image_analyzer
 2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: internet_search
 2026-07-09 14:05:05 | INFO     | AgenticAI | Tool registered: browser
+2026-07-09 15:37:46 | INFO     | AgenticAI | Logging system initialized
+2026-07-09 15:37:47 | INFO     | AgenticAI | LLMService initialized with model: gemini-2.5-flash
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: calculator
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: file_reader
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: pdf_reader
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: image_analyzer
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: internet_search
+2026-07-09 15:37:49 | INFO     | AgenticAI | Tool registered: browser

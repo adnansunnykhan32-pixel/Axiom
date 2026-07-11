@@ -1,0 +1,8 @@
+2026-07-11 16:19:55 | INFO     | Axiom | Logging system initialized
+2026-07-11 16:19:55 | INFO     | Axiom | LLMService initialized with model: gemini-2.5-flash
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: calculator
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: file_reader
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: pdf_reader
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: image_analyzer
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: internet_search
+2026-07-11 16:19:59 | INFO     | Axiom | Tool registered: browser

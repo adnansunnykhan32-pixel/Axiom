@@ -44,7 +44,7 @@ class Settings:
 
     @property
     def app_name(self) -> str:
-        return self.get('app.name', 'AgenticAI')
+        return self.get('app.name', 'Axiom')
 
     @property
     def app_version(self) -> str:
