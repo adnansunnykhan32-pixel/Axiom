@@ -56,3 +56,4 @@ Thanks to everyone who helps improve Axiom Nova.
 - Bug fixes
 - Documentation updates
 - Code optimization
+new
