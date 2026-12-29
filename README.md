@@ -43,3 +43,17 @@ Your intelligent multi-agent assistant powered by Google Gemini.
 
 ```bash
 python main.py
+
+
+
+## Contributors
+
+Thanks to everyone who helps improve Axiom Nova.
+
+## Community Contributions
+
+- Feature improvements
+- Bug fixes
+- Documentation updates
+- Code optimization
+new
